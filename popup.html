@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 220px;
+      padding: 16px;
+      font-family: -apple-system, sans-serif;
+      font-size: 14px;
+      color: #1a1a1a;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 15px;
+    }
+    .desc {
+      font-size: 12px;
+      color: #666;
+      margin-bottom: 14px;
+      line-height: 1.5;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      margin-bottom: 8px;
+    }
+    #startBtn {
+      background: #000;
+      color: #fff;
+    }
+    #startBtn:disabled {
+      background: #999;
+      cursor: not-allowed;
+    }
+    #stopBtn {
+      background: #f0f0f0;
+      color: #333;
+    }
+    #status {
+      font-size: 12px;
+      color: #444;
+      min-height: 18px;
+      margin-top: 4px;
+    }
+    .warning {
+      font-size: 11px;
+      color: #c00;
+      margin-top: 10px;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <h2>🗑️ Threads 일괄 삭제</h2>
+  <div class="desc">내 프로필 페이지에서 실행하세요.<br>게시물마다 체크박스가 생기면<br>삭제할 것만 선택 후 삭제하세요.</div>
+  <button id="startBtn">☑️ 선택 모드 시작</button>
+  <button id="stopBtn">✕ 선택 모드 종료</button>
+  <div id="status">대기 중...</div>
+  <div class="warning">⚠️ 삭제된 게시물은 복구되지 않습니다.</div>
+  <script src="popup.js"></script>
+</body>
+</html>

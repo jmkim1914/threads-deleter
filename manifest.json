@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Threads 게시물 일괄 삭제",
+  "version": "1.0",
+  "description": "내 Threads 게시물을 일괄 삭제합니다.",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["https://www.threads.com/*"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.threads.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
